@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+s=$1
+
+case "$s" in
+   vojtik)
+    echo hi vojtik
+    ;;
+   buddy)
+    echo hi buddy
+    ;;
+   guy)
+    echo hello guy
+    ;;
+   *)
+    echo wildcard case
+esac

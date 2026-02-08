@@ -1,0 +1,14 @@
+#!/bin/bash
+
+# Function are like a programs
+# HAS EXIT CODE WITH THE $?
+greet() {
+    #THE VARIABLE IS GLOBAL
+    # name=$1
+    local name=$1
+    echo "hello $name
+}
+
+for name in "$@"; do
+    greet "$name"
+done

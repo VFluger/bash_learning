@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+
+hello() {
+    local a=$1
+    echo "hello $a!"
+}
+
+goodbye(){
+    local a=$1
+    echo "goodbye $a!"
+}
+
+if (( $# == 0 ));then
+    echo "name required!" >&2
+    exit 1
+fi
+
+for name in "$@"; do
+    case "$name" in
+        d*) hello "$name";;
+        b*) hello "$name" ;;
+        *) goodbye "$name" ;;
+    esac
+done

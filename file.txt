@@ -1,0 +1,5 @@
+vojtik
+hanicka
+cactus
+cybersec
+bash

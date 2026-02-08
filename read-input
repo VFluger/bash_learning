@@ -1,0 +1,8 @@
+#!/bin/bash
+
+# -r don't allow backslash inter
+# we can read every line of input
+# but processing line by line is WAY SLOWER than cat or pager
+while read -r line; do
+    echo "you said $line"
+done

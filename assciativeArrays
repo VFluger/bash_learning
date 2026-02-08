@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+
+declare -A arr
+
+arr[foo]=1
+arr[baz]=2
+arr[bar]=3
+
+echo "${!arr[@]}"
+echo "${arr[@]}"
+
+for key in ${!arr[@]}; do
+    echo "for key: $key: value: ${arr[$key]}"
+done

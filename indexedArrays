@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+
+array=(foo bar baz)
+# Only first element printed
+# echo "$array"
+
+second_array=("${first_array[@]}")
+
+echo "0: ${array[0]}"
+echo "1: ${array[1]}"
+echo "2: ${array[2]}"
+echo "3: ${array[3]}"
+echo "-1: ${array[-1]}"
+
+# Show all array elements
+echo "*: ${array[*]}"
+echo "@: ${array[@]}"
+
+# NEED TO BE @ TO LOOP OVER
+# NEED TO HAVE QUOTES AROUND
+#   OR STING IS GONNA BE BROKEN
+for item in "${array[@]}";do
+    echo "the item is: $item"
+done
+
+echo "Length: ${#array[@]}"
